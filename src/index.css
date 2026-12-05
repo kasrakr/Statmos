@@ -1,0 +1,83 @@
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource-variable/jetbrains-mono';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: 21 25 34;
+  --ink-soft: 74 82 99;
+  --ink-faint: 120 128 146;
+  --paper: 245 246 248;
+  --paper-raised: 255 255 255;
+  --paper-sunk: 237 239 243;
+  --line: 224 228 235;
+  --accent: 36 87 230;
+  --accent-soft: 230 237 253;
+  --danger: 200 50 50;
+  color-scheme: light;
+}
+
+.dark {
+  --ink: 232 235 242;
+  --ink-soft: 164 172 189;
+  --ink-faint: 128 137 156;
+  --paper: 14 17 22;
+  --paper-raised: 21 25 34;
+  --paper-sunk: 11 13 17;
+  --line: 38 44 56;
+  --accent: 123 155 255;
+  --accent-soft: 28 39 69;
+  --danger: 255 122 122;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  /* Recharts draws focus outlines on its wrappers; the chart is read with the pointer. */
+  .recharts-wrapper:focus,
+  .recharts-surface:focus {
+    outline: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-paper-raised;
+    box-shadow: 0 1px 2px rgb(var(--ink) / 0.04);
+  }
+  .num {
+    @apply font-mono;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hide the browser's number spinners; StatLab draws its own stepper buttons. */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
