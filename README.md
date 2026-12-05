@@ -1,4 +1,4 @@
-# StatLab
+# Statmos
 
 An interactive statistics and probability visualiser. Pick a distribution, enter its parameters, and see the PMF/PDF, CDF, summary statistics and probabilities update immediately.
 

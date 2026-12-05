@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 
 export type Theme = 'light' | 'dark'
-const KEY = 'statlab-theme'
+const KEY = 'statmos-theme'
 
 function readTheme(): Theme {
   try {

@@ -31,7 +31,7 @@ export const poisson: Distribution = {
       lambda:
         positiveError(lambda, 'λ') ??
         (lambda > MAX_POISSON_LAMBDA
-          ? `StatLab supports λ up to ${MAX_POISSON_LAMBDA.toLocaleString('en-US')} so the chart stays readable.`
+          ? `Statmos supports λ up to ${MAX_POISSON_LAMBDA.toLocaleString('en-US')} so the chart stays readable.`
           : undefined),
     }),
 

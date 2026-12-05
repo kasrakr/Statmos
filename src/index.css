@@ -72,7 +72,7 @@
   }
 }
 
-/* Hide the browser's number spinners; StatLab draws its own stepper buttons. */
+/* Hide the browser's number spinners; Statmos draws its own stepper buttons. */
 input[type='number']::-webkit-outer-spin-button,
 input[type='number']::-webkit-inner-spin-button {
   -webkit-appearance: none;

@@ -7,7 +7,7 @@ import { uniform } from './uniform'
 import { exponential } from './exponential'
 
 /**
- * Registry of every distribution StatLab offers. To add one, create a file that
+ * Registry of every distribution Statmos offers. To add one, create a file that
  * implements `Distribution` and append it here; the sidebar, parameter panel,
  * charts, statistics and calculator all read from this list.
  */

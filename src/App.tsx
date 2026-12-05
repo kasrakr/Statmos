@@ -57,7 +57,7 @@ export default function App() {
   const calcState = calcById[dist.id] ?? defaultCalc(dist)
 
   useEffect(() => {
-    document.title = `${dist.name} · StatLab`
+    document.title = `${dist.name} · Statmos`
   }, [dist.name])
 
   // Close the mobile drawer with Escape.
@@ -137,7 +137,7 @@ export default function App() {
             <Menu size={20} />
           </button>
           <Logo size={24} />
-          <span className="font-semibold tracking-tight">StatLab</span>
+          <span className="font-semibold tracking-tight">Statmos</span>
         </header>
 
         <main className="mx-auto w-full max-w-[1240px] px-4 py-6 sm:px-8 sm:py-10">

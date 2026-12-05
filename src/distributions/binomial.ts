@@ -46,7 +46,7 @@ export const binomial: Distribution = {
         : !isCount(n)
           ? 'Number of trials must be a whole number, 0 or more.'
           : n > MAX_TRIALS
-            ? `StatLab supports up to ${MAX_TRIALS.toLocaleString('en-US')} trials so the chart stays readable.`
+            ? `Statmos supports up to ${MAX_TRIALS.toLocaleString('en-US')} trials so the chart stays readable.`
             : undefined,
       p: probabilityError(p, 'p'),
     }),

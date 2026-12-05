@@ -31,7 +31,7 @@ export function Sidebar({ selectedId, onSelect, query, onQueryChange, theme, onT
       <div className="flex items-center justify-between px-5 pb-4 pt-5">
         <div className="flex items-center gap-2.5">
           <Logo />
-          <span className="text-lg font-semibold tracking-tight">StatLab</span>
+          <span className="text-lg font-semibold tracking-tight">Statmos</span>
         </div>
         <button
           type="button"

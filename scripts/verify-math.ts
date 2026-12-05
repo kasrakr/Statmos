@@ -1,5 +1,5 @@
 /**
- * Independent verification of StatLab's mathematics. Run with: npm test
+ * Independent verification of Statmos's mathematics. Run with: npm test
  *
  * 1. Textbook values worked out by hand.
  * 2. Agreement with jStat (dev dependency only; not shipped in the app).
