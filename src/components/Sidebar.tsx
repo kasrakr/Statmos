@@ -109,6 +109,9 @@ export function Sidebar({ selectedId, onSelect, query, onQueryChange, theme, onT
       </nav>
 
       <div className="border-t border-line px-4 py-4">
+        <p className="mb-3 bg-gradient-to-r from-accent to-ink-soft bg-clip-text text-xs font-semibold tracking-tight text-transparent">
+          Made by Kasra Karimian
+        </p>
         <p className="pb-2 text-xs font-medium text-ink-faint">Theme</p>
         <ThemeToggle theme={theme} onChange={onThemeChange} />
       </div>
