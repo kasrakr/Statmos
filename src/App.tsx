@@ -194,6 +194,9 @@ export default function App() {
             </div>
           </div>
         </main>
+        <footer className="mx-auto w-full max-w-[1240px] px-4 pb-5 text-right text-xs text-ink-faint sm:px-8">
+          Made by Kasra Karimian
+        </footer>
       </div>
     </div>
   )
