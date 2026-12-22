@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Statmos — Interactive Statistics &amp; Probability Visualizer</title>
+  <desc id="desc">A blue and violet gradient banner with probability curves and a compact chart motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b3c"/><stop offset=".52" stop-color="#1d4ed8"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <g opacity=".12" fill="#fff"><circle cx="1080" cy="42" r="100"/><circle cx="1160" cy="270" r="130"/><circle cx="780" cy="-20" r="72"/></g>
+  <g stroke="#fff" stroke-opacity=".16"><path d="M0 75H1200M0 150H1200M0 225H1200M200 0V300M400 0V300M600 0V300M800 0V300M1000 0V300"/></g>
+  <g transform="translate(72 68)"><rect width="82" height="82" rx="22" fill="#fff" fill-opacity=".15" stroke="#fff" stroke-opacity=".35"/><path d="M16 57 C28 57 32 19 43 19 C54 19 57 57 68 57" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" filter="url(#glow)"/><text x="0" y="144" fill="#dbeafe" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">PROBABILITY MADE VISUAL</text></g>
+  <g transform="translate(260 0)"><text x="0" y="128" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Statmos</text><text x="4" y="177" fill="#dbeafe" font-family="Arial,sans-serif" font-size="27">Interactive Statistics &amp; Probability Visualizer</text><text x="4" y="220" fill="#bfdbfe" font-family="Arial,sans-serif" font-size="18">Explore distributions · Understand patterns · Calculate probabilities</text></g>
+  <g transform="translate(850 66)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 160H280" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M4 159 C30 158 45 150 62 126 C85 92 103 20 140 18 C177 20 195 92 218 126 C235 150 250 158 276 159" stroke="url(#curve)" stroke-width="5" filter="url(#glow)"/><path d="M4 159 C30 158 45 150 62 126 C85 92 103 20 140 18 C177 20 195 92 218 126 C235 150 250 158 276 159 L276 160 L4 160Z" fill="#93c5fd" fill-opacity=".14" stroke="none"/><g fill="#fbbf24" stroke="none"><rect x="16" y="126" width="22" height="34" rx="4"/><rect x="48" y="101" width="22" height="59" rx="4"/><rect x="80" y="66" width="22" height="94" rx="4"/><rect x="112" y="40" width="22" height="120" rx="4"/><rect x="144" y="52" width="22" height="108" rx="4"/><rect x="176" y="83" width="22" height="77" rx="4"/><rect x="208" y="116" width="22" height="44" rx="4"/><rect x="240" y="137" width="22" height="23" rx="4"/></g></g>
+</svg>
