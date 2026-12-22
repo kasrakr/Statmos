@@ -108,7 +108,7 @@ Statmos currently supports six distributions, organized into two groups:
 Explore the probability of success and failure, adjust `p`, and inspect the resulting probability mass function.
 
 <div align="center">
-  <img src="docs/images/bernoulli-light.webp" alt="Statmos showing the Bernoulli distribution, parameter panel, PMF chart, and summary statistics in light mode" width="900" />
+  <img src="docs/images/bernoulli-light.png" alt="Statmos showing the Bernoulli distribution, parameter panel, PMF chart, and summary statistics in light mode" width="900" />
 </div>
 
 ### 2. Normal — PDF and Interval Probability
@@ -116,7 +116,7 @@ Explore the probability of success and failure, adjust `p`, and inspect the resu
 View the normal density curve and highlight an interval to see the corresponding probability represented as an area under the curve.
 
 <div align="center">
-  <img src="docs/images/normal-light.webp" alt="Statmos showing the Normal distribution, PDF curve, parameter panel, and highlighted interval probability in light mode" width="900" />
+  <img src="docs/images/normal-light.png" alt="Statmos showing the Normal distribution, PDF curve, parameter panel, and highlighted interval probability in light mode" width="900" />
 </div>
 
 ### 3. Poisson — PMF and Probability Calculator
@@ -124,7 +124,7 @@ View the normal density curve and highlight an interval to see the corresponding
 Inspect discrete event probabilities, compare the distribution's statistics, and calculate the probability of an inclusive interval.
 
 <div align="center">
-  <img src="docs/images/poisson-light.webp" alt="Statmos showing the Poisson distribution, highlighted PMF outcomes, statistics, and probability calculator" width="900" />
+  <img src="docs/images/poisson-light.png" alt="Statmos showing the Poisson distribution, highlighted PMF outcomes, statistics, and probability calculator" width="900" />
 </div>
 
 ### 4. Dark Theme
@@ -132,7 +132,7 @@ Inspect discrete event probabilities, compare the distribution's statistics, and
 The same interactive workspace is also available in a dark theme.
 
 <div align="center">
-  <img src="docs/images/normal-dark.webp" alt="Statmos showing the Normal distribution and CDF chart in dark mode" width="900" />
+  <img src="docs/images/normal-dark.png" alt="Statmos showing the Normal distribution and CDF chart in dark mode" width="900" />
 </div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
